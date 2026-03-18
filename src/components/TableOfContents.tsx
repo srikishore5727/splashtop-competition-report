@@ -58,6 +58,7 @@ export const TableOfContents: React.FC<{ onNavigate: (index: number) => void }> 
       iconBg: "bg-pink-50",
       items: [
         { label: "Keyword Performance", slideIndex: 5 },
+        { label: "Targeting Keywords Trend", slideIndex: 6 }
       ]
     },
     {
