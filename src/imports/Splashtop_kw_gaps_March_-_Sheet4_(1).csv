@@ -1,0 +1,9 @@
+,,Intents,Volume,KD,ST,TV,AD,GMPC
+remote desktop connection,a,Informational,14800,90,0,6,3,13
+free remote desktop,a,Informational,3600,88,0,2,5,13
+how to remote view,a,Informational,1900,31,0,93,49,77
+remote access from computer,a,"Commercial, Informational",1300,100,0,7,5,8
+setup remote access,a,Informational,170,71,0,7,5,16
+windows remote dekstop,a,Informational,170,76,0,82,8,23
+remote mac desktop,a,"Commercial, Informational",140,54,0,32,5,24
+remote viewing,a,Informational,18100,54,0,48,75,0

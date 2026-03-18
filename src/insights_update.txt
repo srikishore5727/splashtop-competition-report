@@ -1,0 +1,80 @@
+COMPREHENSIVE INSIGHT UPDATES - ALL SLIDES
+
+This file contains all the updated insight descriptions (under 100 characters with specific data).
+Format: "Metric Start→End (Oct-Jan, +/-%Change) brief insight"
+
+===== SLIDE 2: ORGANIC TRAFFIC OVERVIEW =====
+[✓ DONE] Splashtop's Stable Performance: "Traffic declined from ~385K (Oct) to ~345K (Jan), indicating a steady downward trend rather than a sharp drop."
+[✓ DONE] AnyDesk's Market Decline: "Traffic 9.3M→8.9M (Oct–Jan, −4.3%) market traffic decline creates opportunity."
+[✓ DONE] Splashtop's Brand Recognition: "Branded 195k→165k (Oct-Jan, -15.4%) seasonal decline with strong recognition."
+[✓ DONE] AnyDesk's Branded Searches: "Branded traffic 9M→7.8M (Oct–Jan, −13.3%) broader branded demand decline."
+[✓ DONE] Splashtop's Content Strategy: "Non-branded 179k-191k nearly equals branded, strong content strategy."
+[✓ DONE] AnyDesk's Non-Branded Growth: "Non-branded traffic 344k→1.03M (Oct–Jan, +199%) exceptional discovery traffic growth."
+
+===== SLIDE 4: KEYWORD PERFORMANCE =====
+[✓ DONE] Splashtop's Keyword Expansion: "Keywords 51k→57k (Oct-Jan, +11%) highest growth among competitors."
+[✓ DONE] AnyDesk's Keyword Footprint: "Keywords 97k→89k (Oct–Jan, −8.2%) declining keyword coverage."
+[✓ DONE] Splashtop's Page 1 Growth: "Page 1: 6k→8k (Oct-Jan, +33%) highest growth, effective optimization."
+[✓ DONE] TeamViewer's Market Leadership: "Page 1 positions 11k→11k (Oct–Jan, 0%) maintains ranking leadership."
+
+===== SLIDE 6: REMOTE ACCESS =====
+[✓ DONE] Splashtop's Competitive Coverage: "Keywords 399→380 (Oct-Jan, -5%)."
+[✓ DONE] AnyDesk's Limited Reach: "Keywords 259-295 trails Splashtop. Leadership opportunity available."
+[✓ DONE] Splashtop's Traffic Growth: "Traffic 1.5k→2.8k (Oct-Jan, +81%) strong keyword conversion growth."
+[✓ DONE] TeamViewer's Volatile Pattern: "Traffic peaks near 5.8k (Oct–Jan) indicating unstable traffic pattern."
+[✓ DONE] Splashtop's Page 1 Presence: "Page 1: 297→321 (Oct-Jan, +8%) competing with TeamViewer."
+[✓ DONE] TeamViewer's Consistent Leadership: "Page 1 positions 336→339 (Oct–Jan, +1%) maintains ranking leadership."
+
+===== SLIDE 7: REMOTE DESKTOP =====
+[✓ DONE] Splashtop's Category Leadership: "Keywords 523→556 (Oct-Jan, +6%) leads category vs TeamViewer 350-402."
+[✓ DONE] AnyDesk's Declining Coverage: "Keywords 588→512 (Oct-Jan, -13%). Splashtop capitalizes on decline."
+[✓ DONE] Splashtop's Growing Traffic: "Traffic 1.0k→2.1k (Oct-Jan, +101%) volatile growth, healthy baseline."
+[✓ DONE] AnyDesk's Market Volatility: "Traffic spikes near 6.3k (Oct–Jan) indicating volatile traffic pattern."
+[✓ DONE] Splashtop's Exceptional Growth: "Page 1 positions 305→392 (Oct-Jan, +28%) strongest category performance."
+[✓ DONE] AnyDesk's Stable Leadership: "Page 1 positions 356-376. Splashtop 305→392 closing the gap fast."
+
+===== SLIDE 8: REMOTE SUPPORT =====
+[PENDING] Splashtop's Stable Positioning: "Keywords 80→80 (Oct-Jan, 0%) stable keyword coverage in support segment"
+[PENDING] BeyondTrust's Dramatic Decline: "Keywords 104→73 (Oct-Jan, −30%) sharp keyword decline creates opportunity."
+[PENDING] Splashtop's Consistent Growth: "Traffic 506→561 (Oct-Jan, +11%) consistent growth, effective optimization."
+[PENDING] BeyondTrust's Volatility: "Traffic 1.4k→2.8k fluctuates, while steady traffic growth signals stability."
+[PENDING] Splashtop's Page 1 Momentum: "Page 1 positions 64→67 (Oct-Jan, +5%) improving"
+[PENDING] TeamViewer's Steady Authority: "Page 1 positions 77→80 stable, while 64→67 growth narrows ranking gap."
+
+===== SLIDE 9: REMOTE CONNECTION =====
+[PENDING] Splashtop's Niche Presence: "Keywords 10-11 stable in connection niche for technical users."
+[PENDING] TeamViewer's Category Dominance: "Keywords 39→41 (Oct–Jan, +5%) maintains higher keyword leadership."
+[PENDING] Splashtop's Exceptional Growth: "Traffic 26→60 (Oct-Jan, +131%) strongest category performance."
+[PENDING] TeamViewer's Traffic Instability: "Traffic 84→154 fluctuates (Oct–Jan) indicating unstable traffic pattern."
+[PENDING] Splashtop's Quality Rankings: "Page 1: 7→8 (Oct-Jan, +14%) 70-80% ratio shows quality."
+[PENDING] TeamViewer's Page 1 Dominance: "Page 1 positions 32→35 (Oct–Jan, +9%) maintains higher ranking leadership."
+
+===== SLIDE 10: SECURE REMOTE =====
+[PENDING] Splashtop's Security Leadership: "Keywords 17→19 (Oct–Jan, +12%) leads category keyword coverage."
+[PENDING] BeyondTrust's Position: "Keywords 8→10 (Oct–Jan, +25%) trails category keyword coverage."
+[PENDING] Splashtop's Traffic Performance: "Traffic 235→239 (Oct-Jan, +2%) 3-5x TeamViewer volume."
+[PENDING] BeyondTrust's Market Dominance: "Traffic 1.6k→2.2k (Oct–Jan, +38%) maintains higher traffic volume."
+[PENDING] Splashtop's Page 1 Dominance: "Page 1: 16-18 (85-95%) market-leading visibility for security searches."
+[PENDING] BeyondTrust's Security Authority: "Page 1 positions 8→9 (Oct–Jan, +12%) stable ranking authority."
+
+===== SLIDE 12: AI KEYWORDS ANALYSIS =====
+[PENDING] Splashtop's AI Keyword Growth: "AI Keywords 1.1k→1.8k (Oct-Jan, +58%) strongest momentum in AI visibility."
+[PENDING] TeamViewer's AI Leadership: "Keywords 1.7k→1.8k (Oct–Jan, +6%) maintains higher keyword leadership."
+[PENDING] Splashtop's Branded AI Growth: "Branded AI 85→142 (Oct-Jan, +67%) improving brand in AI results."
+[PENDING] TeamViewer's Branded AI Authority: "Branded AI keywords 733→733 (Oct–Jan, 0%) maintains branded keyword leadership."
+[PENDING] Splashtop's Non-Branded AI Leadership: "Non-branded AI 1.0k→1.6k (Oct-Jan, +57%) outpaces competitors."
+[PENDING] TeamViewer's Non-Branded AI Presence: "Non-branded AI keywords ~1.0k stable (Oct–Jan) indicating slower expansion."
+
+===== SLIDE 13: AI TRAFFIC ANALYSIS =====
+[PENDING] Splashtop's AI Traffic Surge: "AI Traffic 4k→11k (Oct-Jan, +175%) exceptional AI Overview performance."
+[PENDING] AnyDesk's Traffic Spike: "Traffic 2k→3k (Oct–Jan, +50%) second-highest AI overview traffic growth."
+[PENDING] Splashtop's Stable Brand Presence: "Branded AI 766-1.0k stable brand presence in AI results."
+[PENDING] TeamViewer's Branded AI Traffic: "Branded AI traffic 6k→10k fluctuates (Oct–Jan) indicating unstable demand"
+[PENDING] Splashtop's Non-Branded AI Dominance: "Non-branded AI 3k→10k (Oct-Jan, +233%) market-leading performance."
+[PENDING] TeamViewer's Non-Branded AI Spike: "Traffic 2k→3k (Oct–Jan, +50%) second-highest AI overview traffic growth."
+
+===== SLIDE 15: BACKLINK PERFORMANCE =====
+[PENDING] Splashtop's Domain Growth: "Domains 15.9k→17.1k (Oct-Jan, +7.3%) consistent link building momentum."
+[PENDING] TeamViewer's Domain Decline: "Domains 124k→117k (Oct–Jan, −5.4%) declining referring domain authority."
+[PENDING] Splashtop's Quality Profile: "Backlinks 1.2M-1.8M efficient profile, ~100 per domain quality focus."
+[PENDING] TeamViewer's Backlink Volume: "Backlinks 10M→18.8M (Oct–Jan, +88%) large but highly volatile backlink volume"

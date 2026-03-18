@@ -1,0 +1,236 @@
+
+<div style="padding: 24px 0; font-family: var(--font-sans);">
+
+  <!-- Slide header -->
+  <div style="margin-bottom: 20px;">
+    <p style="font-size: 11px; font-weight: 500; letter-spacing: 0.08em; color: var(--color-text-tertiary); text-transform: uppercase; margin: 0 0 4px;">Splashtop · SEO Performance</p>
+    <h2 style="font-size: 22px; font-weight: 500; margin: 0; color: var(--color-text-primary);">Keyword targeting dashboard</h2>
+    <p style="font-size: 13px; color: var(--color-text-secondary); margin: 4px 0 0;">Dec – Feb rankings · 15 tracked keywords</p>
+  </div>
+
+  <!-- Top metric cards -->
+  <div style="display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); gap: 10px; margin-bottom: 20px;">
+    <div style="background: var(--color-background-secondary); border-radius: var(--border-radius-md); padding: 12px 14px;">
+      <p style="font-size: 11px; color: var(--color-text-tertiary); margin: 0 0 4px; font-weight: 500;">Total MSV</p>
+      <p style="font-size: 22px; font-weight: 500; margin: 0; color: var(--color-text-primary);">~107K</p>
+      <p style="font-size: 11px; color: var(--color-text-tertiary); margin: 4px 0 0;">monthly searches</p>
+    </div>
+    <div style="background: var(--color-background-secondary); border-radius: var(--border-radius-md); padding: 12px 14px;">
+      <p style="font-size: 11px; color: var(--color-text-tertiary); margin: 0 0 4px; font-weight: 500;">Avg KD</p>
+      <p style="font-size: 22px; font-weight: 500; margin: 0; color: var(--color-text-primary);">56 / 100</p>
+      <p style="font-size: 11px; color: var(--color-text-tertiary); margin: 4px 0 0;">keyword difficulty</p>
+    </div>
+    <div style="background: var(--color-background-secondary); border-radius: var(--border-radius-md); padding: 12px 14px;">
+      <p style="font-size: 11px; color: var(--color-text-tertiary); margin: 0 0 4px; font-weight: 500;">Improved rank</p>
+      <p style="font-size: 22px; font-weight: 500; margin: 0; color: #3B6D11;">6 keywords</p>
+      <p style="font-size: 11px; color: var(--color-text-tertiary); margin: 4px 0 0;">Dec → Feb</p>
+    </div>
+    <div style="background: var(--color-background-secondary); border-radius: var(--border-radius-md); padding: 12px 14px;">
+      <p style="font-size: 11px; color: var(--color-text-tertiary); margin: 0 0 4px; font-weight: 500;">Easy wins</p>
+      <p style="font-size: 22px; font-weight: 500; margin: 0; color: #185FA5;">5 keywords</p>
+      <p style="font-size: 11px; color: var(--color-text-tertiary); margin: 4px 0 0;">KD under 35</p>
+    </div>
+  </div>
+
+  <!-- Two column layout: Bar chart + Scatter -->
+  <div style="display: grid; grid-template-columns: minmax(0,1.5fr) minmax(0,1fr); gap: 16px; margin-bottom: 16px;">
+
+    <!-- Bar chart: MSV -->
+    <div style="background: var(--color-background-primary); border: 0.5px solid var(--color-border-tertiary); border-radius: var(--border-radius-lg); padding: 16px;">
+      <p style="font-size: 13px; font-weight: 500; margin: 0 0 2px; color: var(--color-text-primary);">Monthly search volume by keyword</p>
+      <p style="font-size: 11px; color: var(--color-text-tertiary); margin: 0 0 14px;">Bars show opportunity size</p>
+      <div style="position: relative; width: 100%; height: 280px;">
+        <canvas id="barChart"></canvas>
+      </div>
+    </div>
+
+    <!-- Bubble: MSV vs KD -->
+    <div style="background: var(--color-background-primary); border: 0.5px solid var(--color-border-tertiary); border-radius: var(--border-radius-lg); padding: 16px;">
+      <p style="font-size: 13px; font-weight: 500; margin: 0 0 2px; color: var(--color-text-primary);">MSV vs keyword difficulty</p>
+      <p style="font-size: 11px; color: var(--color-text-tertiary); margin: 0 0 14px;">Top-left = easy wins</p>
+      <div style="position: relative; width: 100%; height: 280px;">
+        <canvas id="scatterChart"></canvas>
+      </div>
+      <!-- Quadrant labels -->
+      <div style="display: flex; justify-content: space-between; font-size: 10px; color: var(--color-text-tertiary); margin-top: 4px;">
+        <span>← Low difficulty</span>
+        <span>High difficulty →</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Ranking trend table -->
+  <div style="background: var(--color-background-primary); border: 0.5px solid var(--color-border-tertiary); border-radius: var(--border-radius-lg); padding: 16px;">
+    <p style="font-size: 13px; font-weight: 500; margin: 0 0 2px; color: var(--color-text-primary);">Ranking trend: Dec → Jan → Feb</p>
+    <p style="font-size: 11px; color: var(--color-text-tertiary); margin: 0 0 12px;">Lower rank number = better position &nbsp;·&nbsp; <span style="color: #3B6D11;">↑ Improved</span> &nbsp;·&nbsp; <span style="color: #A32D2D;">↓ Dropped</span> &nbsp;·&nbsp; <span style="color: var(--color-text-tertiary);">– Stable</span></p>
+    <div style="overflow-x: auto;">
+      <table style="width: 100%; border-collapse: collapse; font-size: 12px; table-layout: fixed;">
+        <thead>
+          <tr style="border-bottom: 0.5px solid var(--color-border-secondary);">
+            <th style="text-align: left; padding: 6px 8px; font-weight: 500; color: var(--color-text-secondary); width: 32%;">Keyword</th>
+            <th style="text-align: center; padding: 6px 8px; font-weight: 500; color: var(--color-text-secondary); width: 10%;">MSV</th>
+            <th style="text-align: center; padding: 6px 8px; font-weight: 500; color: var(--color-text-secondary); width: 8%;">KD</th>
+            <th style="text-align: center; padding: 6px 8px; font-weight: 500; color: var(--color-text-secondary); width: 10%;">Dec</th>
+            <th style="text-align: center; padding: 6px 8px; font-weight: 500; color: var(--color-text-secondary); width: 10%;">Jan</th>
+            <th style="text-align: center; padding: 6px 8px; font-weight: 500; color: var(--color-text-secondary); width: 10%;">Feb</th>
+            <th style="text-align: center; padding: 6px 8px; font-weight: 500; color: var(--color-text-secondary); width: 20%;">Trend</th>
+          </tr>
+        </thead>
+        <tbody id="rankTable"></tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- Figma guide note -->
+  <div style="margin-top: 14px; padding: 10px 14px; background: var(--color-background-info); border-radius: var(--border-radius-md); font-size: 11px; color: var(--color-text-info);">
+    <strong style="font-weight: 500;">Figma tip:</strong> Use Auto Layout frame (1440×900) · Top section = 4-column grid of metric cards · Middle = two columns (bar chart frame + scatter frame) · Bottom = full-width table frame. Font: Inter or your brand typeface.
+  </div>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.js"></script>
+<script>
+const data = [
+  { kw: 'remote desktop',        msv: 74000, kd: 100, dec: 12, jan: 15, feb: 18 },
+  { kw: 'remote access',         msv: 8100,  kd: 100, dec: 3,  jan: 10, feb: 4  },
+  { kw: 'remote support',        msv: 4400,  kd: 100, dec: 10, jan: 7,  feb: 8  },
+  { kw: 'remote desktop sw',     msv: 3600,  kd: 98,  dec: 11, jan: 8,  feb: 5  },
+  { kw: 'remote access sw',      msv: 3600,  kd: 98,  dec: 10, jan: 10, feb: 7  },
+  { kw: 'patch management',      msv: 2900,  kd: 37,  dec: 58, jan: 55, feb: 58 },
+  { kw: 'remote support sw',     msv: 1900,  kd: 59,  dec: 9,  jan: 9,  feb: 4  },
+  { kw: 'teamviewer alternative',msv: 1900,  kd: 45,  dec: 4,  jan: 4,  feb: 4  },
+  { kw: 'patch management sw',   msv: 1300,  kd: 25,  dec: 67, jan: 62, feb: 57 },
+  { kw: 'teamviewer pricing',    msv: 1000,  kd: 39,  dec: 8,  jan: 8,  feb: 8  },
+  { kw: 'anydesk alternative',   msv: 590,   kd: 28,  dec: null,jan: 42, feb: 42 },
+  { kw: 'anydesk pricing',       msv: 590,   kd: 32,  dec: 5,  jan: 5,  feb: 7  },
+  { kw: 'logmein pricing',       msv: 320,   kd: 37,  dec: 7,  jan: 7,  feb: 7  },
+  { kw: 'logmein alternative',   msv: 210,   kd: 25,  dec: 2,  jan: 2,  feb: 2  },
+  { kw: 'autonomous endpoint mgmt', msv: 170, kd: 18, dec: 7,  jan: 8,  feb: 7  },
+];
+
+// Color by KD
+function kdColor(kd, alpha) {
+  if (kd <= 35) return `rgba(59,109,17,${alpha})`;
+  if (kd <= 60) return `rgba(24,95,165,${alpha})`;
+  return `rgba(163,45,45,${alpha})`;
+}
+
+// BAR CHART
+new Chart(document.getElementById('barChart'), {
+  type: 'bar',
+  data: {
+    labels: data.map(d => d.kw),
+    datasets: [{
+      label: 'MSV',
+      data: data.map(d => d.msv),
+      backgroundColor: data.map(d => kdColor(d.kd, 0.75)),
+      borderColor: data.map(d => kdColor(d.kd, 1)),
+      borderWidth: 0.5,
+      borderRadius: 3,
+    }]
+  },
+  options: {
+    indexAxis: 'y',
+    responsive: true,
+    maintainAspectRatio: false,
+    plugins: {
+      legend: { display: false },
+      tooltip: {
+        callbacks: {
+          label: ctx => ' ' + ctx.raw.toLocaleString() + ' searches/mo'
+        }
+      }
+    },
+    scales: {
+      x: {
+        grid: { color: 'rgba(128,128,128,0.1)' },
+        ticks: {
+          font: { size: 10 },
+          color: '#888',
+          callback: v => v >= 1000 ? (v/1000)+'K' : v
+        }
+      },
+      y: {
+        grid: { display: false },
+        ticks: { font: { size: 10 }, color: '#888' }
+      }
+    }
+  }
+});
+
+// SCATTER CHART
+new Chart(document.getElementById('scatterChart'), {
+  type: 'bubble',
+  data: {
+    datasets: [{
+      label: 'Keywords',
+      data: data.map(d => ({
+        x: d.kd,
+        y: d.msv,
+        r: Math.max(4, Math.sqrt(d.msv) / 14),
+        kw: d.kw
+      })),
+      backgroundColor: data.map(d => kdColor(d.kd, 0.6)),
+      borderColor: data.map(d => kdColor(d.kd, 1)),
+      borderWidth: 0.5,
+    }]
+  },
+  options: {
+    responsive: true,
+    maintainAspectRatio: false,
+    plugins: {
+      legend: { display: false },
+      tooltip: {
+        callbacks: {
+          label: ctx => ctx.raw.kw + ' · MSV ' + ctx.raw.y.toLocaleString() + ' · KD ' + ctx.raw.x
+        }
+      }
+    },
+    scales: {
+      x: {
+        min: 0, max: 110,
+        title: { display: true, text: 'Keyword difficulty', font: { size: 10 }, color: '#888' },
+        grid: { color: 'rgba(128,128,128,0.1)' },
+        ticks: { font: { size: 10 }, color: '#888' }
+      },
+      y: {
+        min: 0, max: 80000,
+        title: { display: true, text: 'Monthly searches', font: { size: 10 }, color: '#888' },
+        grid: { color: 'rgba(128,128,128,0.1)' },
+        ticks: {
+          font: { size: 10 }, color: '#888',
+          callback: v => v >= 1000 ? (v/1000)+'K' : v
+        }
+      }
+    }
+  }
+});
+
+// RANKING TABLE
+const tbody = document.getElementById('rankTable');
+data.forEach((d, i) => {
+  const trend = d.dec === null
+    ? { icon: '→ New', color: '#185FA5' }
+    : d.feb < d.dec
+    ? { icon: '↑ ' + (d.dec - d.feb) + ' positions', color: '#3B6D11' }
+    : d.feb > d.dec
+    ? { icon: '↓ ' + (d.feb - d.dec) + ' positions', color: '#A32D2D' }
+    : { icon: '– Stable', color: '#888' };
+
+  const rowBg = i % 2 === 0 ? 'transparent' : 'rgba(128,128,128,0.04)';
+  const decCell = d.dec === null ? '<span style="color:#888">—</span>' : d.dec;
+
+  // KD badge color
+  const kdBg = d.kd <= 35 ? '#EAF3DE' : d.kd <= 60 ? '#E6F1FB' : '#FCEBEB';
+  const kdTx = d.kd <= 35 ? '#27500A' : d.kd <= 60 ? '#0C447C' : '#791F1F';
+
+  tbody.innerHTML += `<tr style="background:${rowBg}; border-bottom: 0.5px solid rgba(128,128,128,0.08);">
+    <td style="padding:7px 8px; color: var(--color-text-primary); font-size:12px;">${d.kw}</td>
+    <td style="padding:7px 8px; text-align:center; color: var(--color-text-secondary); font-size:12px;">${d.msv >= 1000 ? (d.msv/1000)+'K' : d.msv}</td>
+    <td style="padding:7px 8px; text-align:center;"><span style="background:${kdBg}; color:${kdTx}; font-size:10px; font-weight:500; padding:2px 6px; border-radius:4px;">${d.kd}</span></td>
+    <td style="padding:7px 8px; text-align:center; color: var(--color-text-secondary); font-size:12px;">${decCell}</td>
+    <td style="padding:7px 8px; text-align:center; color: var(--color-text-secondary); font-size:12px;">${d.jan}</td>
+    <td style="padding:7px 8px; text-align:center; color: var(--color-text-secondary); font-size:12px;">${d.feb}</td>
+    <td style="padding:7px 8px; text-align:center; font-size:11px; font-weight:500; color:${trend.color};">${trend.icon}</td>
+  </tr>`;
+});
+</script>
